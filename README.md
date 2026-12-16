@@ -1,6 +1,6 @@
 # Pablo Winck Winter
 
-Fundador da **[Comperta](https://comperta.com.br/)**, CTO da **Movvia** e cofundador da **[Nextside](https://nextside.tech)**. Florianópolis, SC.
+Fundador da **[Comperta](https://comperta.com.br/)**, CTO da **[Movvia](https://movvia.com.br)** e cofundador da **[Nextside](https://nextside.tech)**. Florianópolis, SC.
 
 Construo software com agentes de IA e ajudo fundadores a decidir a parte técnica antes que ela custe caro.
 
@@ -9,7 +9,7 @@ Construo software com agentes de IA e ajudo fundadores a decidir a parte técnic
 ### O que eu faço
 
 - **[Comperta](https://comperta.com.br/):** um robô que lê placa, eixos e categoria nas câmeras que a rodovia já tem e corrige as transações de pedágio, com prova anexada. A IA roda em CPU comum, sem GPU.
-- **Movvia:** infraestrutura de pagamentos e arrecadação para pedágio free flow.
+- **[Movvia](https://movvia.com.br):** infraestrutura de pagamentos e arrecadação para pedágio free flow.
 - **[Nextside](https://nextside.tech):** software criado e evoluído por agentes de IA.
 - **CTO as a Service, arquitetura, consultoria e conselho técnico**, para poucas empresas por vez. [Como funciona](https://www.pablowinter.com.br/).
 
